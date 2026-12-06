@@ -1,4 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://cdn.hk01.com/di/media/images/dw/20261005/1183806852840820736461382.jpeg/kBiEJFWSzrWH7J-AtNA-KNRiYfGijkL-lktRaJZLUWg?v=w640" group-title="港產片",偵戰
+# 分類寫法：group-title 入面用「|」分層，打幾多個就幾多層，入到最尾嗰層先見到節目。
+# 示範：group-title="電視劇|港劇|2026" 就會係 電視劇 → 港劇 → 2026 → 節目。
+# 唔想分層就照舊寫一個名，唔使加「|」。
+#EXTINF:-1 tvg-logo="https://cdn.hk01.com/di/media/images/dw/20261005/1183806852840820736461382.jpeg/kBiEJFWSzrWH7J-AtNA-KNRiYfGijkL-lktRaJZLUWg?v=w640" group-title="電影|港產片",偵戰
 https://github.com/losaikit0923-cyber/mylist.m3u/releases/download/hkmovies/louis.mp4
-
