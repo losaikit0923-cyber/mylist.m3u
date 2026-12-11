@@ -23,3 +23,5 @@ http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 #EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78"group-title="🇭🇰香港频道📡",HOY 78
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+#EXTINF:-1 tvg-id="TSN 4" tvg-name="TSN 4"group-title="加拿大",TSN 4
+http://caonima.898757.xyz/l/vYTsz1duMfMoZbnZP8Oxu3GbC5ueYe5ionJ4Ka03sDUcPHRj8YXMlUeu_x1N3B78/play
