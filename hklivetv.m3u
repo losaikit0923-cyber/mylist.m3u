@@ -3,12 +3,12 @@
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台"group-title="🇭🇰香港频道📡",明珠台
 http://php.jdshipin.com/TVOD/iptv.php?id=mzt
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台"group-title="🇭🇰香港频道📡",明珠台
+https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
-#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
-https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8=tvbxw
 #EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV"group-title="🇭🇰香港频道📡",ViuTV
