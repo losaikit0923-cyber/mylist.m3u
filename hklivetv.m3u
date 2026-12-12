@@ -7,6 +7,7 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
 https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8=tvbxw
 #EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
