@@ -1,10 +1,16 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台"group-title="🇭🇰香港频道📡",翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台"group-title="🇭🇰香港频道📡",翡翠台
+http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="翡翠台" tvg-name="翡翠台"group-title="🇭🇰香港频道📡",翡翠台
+http://112.92.129.96:9898/hls/91/index.m3u8
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台"group-title="🇭🇰香港频道📡",明珠台
 http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 #EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台"group-title="🇭🇰香港频道📡",明珠台
 https://cdn3.indevs.in/stream/tvb/mzt/
+#EXTINF:-1 tvg-id="明珠台" tvg-name="明珠台"group-title="🇭🇰香港频道📡",明珠台
+http://112.92.129.96:9898/hls/110/index.m3u8
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
@@ -15,10 +21,18 @@ https://cdn3.indevs.in/stream/tvb/tvbp/
 https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
+https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
+http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
 #EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV"group-title="🇭🇰香港频道📡",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+#EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV"group-title="🇭🇰香港频道📡",ViuTV
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1 tvg-id="ViuTV Six" tvg-name="ViuTV Six"group-title="🇭🇰香港频道📡",ViuTV Six
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 #EXTINF:-1 tvg-id="rthk 31" tvg-name="RTHK 31"group-title="🇭🇰香港频道📡",RTHK 31
