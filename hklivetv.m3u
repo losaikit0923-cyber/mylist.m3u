@@ -29,6 +29,8 @@ https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/a
 http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
 #EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
+#EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
+http://tv.cloudcdn.me:80/live.ts?channelId=132168&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV"group-title="🇭🇰香港频道📡",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
 #EXTINF:-1 tvg-id="ViuTV" tvg-name="ViuTV"group-title="🇭🇰香港频道📡",ViuTV
