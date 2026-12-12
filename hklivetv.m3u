@@ -7,6 +7,12 @@ http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 https://cdn3.indevs.in/stream/tvb/mzt/
 #EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
+#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
+http://167.88.62.43:64012/0.ts
+#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
+https://cdn3.indevs.in/stream/tvb/tvbp/
+#EXTINF:-1 tvg-id="TVB Plus" tvg-name="TVB Plus"group-title="🇭🇰香港频道📡",TVB Plus
+https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 #EXTINF:-1 tvg-id="无线新闻" tvg-name="无线新闻"group-title="🇭🇰香港频道📡",无线新闻
 http://php.jdshipin.com/TVOD/iptv.php?id=tvbxw
 #EXTINF:-1 tvg-id="TVB娱乐新闻台" tvg-name="TVB娱乐新闻台"group-title="🇭🇰香港频道📡",TVB娱乐新闻台
@@ -21,9 +27,13 @@ http://php.jdshipin.com/TVOD/iptv.php?id=rthk31
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk32
 #EXTINF:-1 tvg-id="rthk 33" tvg-name="RTHK 33"group-title="🇭🇰香港频道📡",RTHK 33
 http://php.jdshipin.com/TVOD/iptv.php?id=rthk33
-#EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78"group-title="🇭🇰香港频道📡",HOY 77
+#EXTINF:-1 tvg-id="HOY 77" tvg-name="HOY 77"group-title="🇭🇰香港频道📡",HOY 77
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 #EXTINF:-1 tvg-id="新時代電視多倫多" tvg-name="新時代電視多倫多"group-title="加拿大",新時代電視多倫多
 http://167.88.62.43:64026/0.ts
 #EXTINF:-1 tvg-id="新時代電視2" tvg-name="新時代電視2"group-title="加拿大",新時代電視2
 http://167.88.62.43:64022/0.ts
+#EXTINF:-1 tvg-id="TVB DRAMA" tvg-name="TVB DRAMA"group-title="🇭🇰香港频道📡",TVB DRAMA
+https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
+#EXTINF:-1 tvg-id="TVB千禧经典" tvg-name="TVB千禧经典"group-title="🇭🇰香港频道📡",TVB千禧经典
+https://cdn3.indevs.in/stream/live/tvbc/
