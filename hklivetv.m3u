@@ -100,4 +100,6 @@ https:\\cdn.qd.je\163189\yzwx
 #EXTINF:-1 tvg-id="TVB 星河台" tvg-name="TVB 星河台"group-title="🇭🇰香港频道📡",TVB 星河台
 https:\\cdn.qd.je\163189\tvbxh
 #EXTINF:-1 tvg-id="Now新聞台" tvg-name="Now新聞台"group-title="🇭🇰香港频道📡",Now新聞台
+http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
+#EXTINF:-1 tvg-id="Now新聞台" tvg-name="Now新聞台"group-title="🇭🇰香港频道📡",Now新聞台
 https://cdn.qd.je/163189/now
