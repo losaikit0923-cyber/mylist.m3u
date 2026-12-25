@@ -101,4 +101,25 @@ https:\\cdn.qd.je\163189\yzwx
 https:\\cdn.qd.je\163189\tvbxh
 #EXTINF:-1 tvg-id="Now新聞台" tvg-name="Now新聞台"group-title="🇭🇰香港频道📡",Now新聞台
 http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-
+#EXTINF:-1 tvg-id="Global News" tvg-name="Global News"group-title="加拿大",Global News
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
+#EXTINF:-1 tvg-id="Global News" tvg-name="Global News"group-title="加拿大",Global News
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-id="Global BC" tvg-name="Global BCs"group-title="加拿大",Global BC
+https://live.corusdigitaldev.com/groupa/live/48a5882b-a1ec-42d7-bfd7-6c2739e737da/live.isml/master.m3u8?checkedby:iptvcat.com
+#EXTINF:-1 tvg-id="Citytv News" tvg-name="Citytv News"group-title="加拿大",Citytv News
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="City News Toronto" tvg-name="City News Toronto"group-title="加拿大",City News Toronto
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-1Mbps.m3u8
+#EXTINF:-1 tvg-id="CP 24" tvg-name="CP 24 Toronto"group-title="加拿大",CP 24
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53614
+#EXTINF:-1 tvg-id="CP 24" tvg-name="CP 24 Toronto"group-title="加拿大",CP 24
+http://kstv.us:8080/live/stephanierb/5494609031/40740.ts
+#EXTINF:-1 tvg-id="CP 24" tvg-name="CP 24 Toronto"group-title="加拿大",CP 24
+http://107.167.16.138/cp24/tracks-v1a1/mono.ts.m3u8?token=test
+#EXTINF:-1 tvg-id="CP 24" tvg-name="CP 24 Toronto"group-title="加拿大",CP 24
+http://primep2.tv:826/live/SourPatchKid/nlnE4DVQUs/36921.ts
+#EXTINF:-1 tvg-id="CBC NEWS" tvg-name="CBC NEWS "group-title="加拿大",CBC NEWS
+https://jmp2.uk/stvp-CABC2300009KD
+#EXTINF:-1 tvg-id="Toronto" tvg-name="CBC News BC "group-title="加拿大",CBC News BC
+https://jmp2.uk/stvp-CA15000018F
