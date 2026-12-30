@@ -87,6 +87,14 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
 https:\\cdn.qd.je\163189\hoy78
 #EXTINF:-1 tvg-id="新時代電視溫哥華" tvg-name="新時代電視溫哥華"group-title="加拿大",新時代電視溫哥華
 http://167.88.62.43:64026/0.ts
+#EXTINF:-1 tvg-id="新時代電視溫哥華" tvg-name="新時代電視溫哥華"group-title="加拿大",新時代電視溫哥華
+http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAyNi8wLnRz&key=888
+#EXTINF:-1 tvg-id="新時代電視多倫多" tvg-name="新時代電視多倫多"group-title="加拿大",新時代電視多倫多
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=90351
+#EXTINF:-1 tvg-id="新時代電視多倫多" tvg-name="新時代電視多倫多"group-title="加拿大",新時代電視多倫多
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=90350
+#EXTINF:-1 tvg-id="新時代2" tvg-name="新時代2"group-title="加拿大",新時代2
+http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=90352
 #EXTINF:-1 tvg-id="TVB DRAMA" tvg-name="TVB DRAMA"group-title="🇭🇰香港频道📡",TVB DRAMA
 https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-id="TVB千禧经典" tvg-name="TVB千禧经典"group-title="🇭🇰香港频道📡",TVB千禧经典
