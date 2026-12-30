@@ -85,10 +85,8 @@ https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/645372.m3u8
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709088.m3u8
 #EXTINF:-1 tvg-id="HOY 78" tvg-name="HOY 78"group-title="🇭🇰香港频道📡",HOY 78
 https:\\cdn.qd.je\163189\hoy78
-#EXTINF:-1 tvg-id="新時代電視多倫多" tvg-name="新時代電視多倫多"group-title="加拿大",新時代電視溫哥華
+#EXTINF:-1 tvg-id="新時代電視溫哥華" tvg-name="新時代電視溫哥華"group-title="加拿大",新時代電視溫哥華
 http://167.88.62.43:64026/0.ts
-#EXTINF:-1 tvg-id="新時代電視2" tvg-name="新時代電視2"group-title="加拿大",新時代電視2
-http://167.88.62.43:64022/0.ts
 #EXTINF:-1 tvg-id="TVB DRAMA" tvg-name="TVB DRAMA"group-title="🇭🇰香港频道📡",TVB DRAMA
 https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-id="TVB千禧经典" tvg-name="TVB千禧经典"group-title="🇭🇰香港频道📡",TVB千禧经典
